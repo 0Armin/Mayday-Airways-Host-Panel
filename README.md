@@ -26,6 +26,16 @@ pwsh -File .\HostPanel\shield.ps1
 
 The script verifies the original assembly and writes a separate copy to HostPanel/shield. It leaves the original intact. Restart and check that Crew shows **Invincible**. Remove the shield folder to return to auto-revive.
 
+## Screenshots
+
+[![Aircraft tab showing 11 live issues with numbered repair locations on the plane](screenshots/aircraft.png)](screenshots/aircraft.png)
+
+| Events | Items |
+| --- | --- |
+| [![Filter failures by aircraft system and trigger events](screenshots/events.png)](screenshots/events.png) | [![Browse the item catalog by icon or search by name](screenshots/items.png)](screenshots/items.png) |
+| **Controls** | **Crew** |
+| [![Refuel, restore power, extinguish fires and clean the cabin](screenshots/controls.png)](screenshots/controls.png) | [![Manage shared funds, host powers and crew revival](screenshots/crew.png)](screenshots/crew.png) |
+
 ## Controls
 
 | Tab | What you can do |
