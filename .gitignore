@@ -1,0 +1,10 @@
+out/
+shield/
+*.dll
+*.exe
+*.zip
+*.log
+.vs/
+.vscode/
+obj/
+bin/
