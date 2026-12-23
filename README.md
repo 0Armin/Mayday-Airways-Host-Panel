@@ -28,13 +28,13 @@ The script verifies the original assembly and writes a separate copy to HostPane
 
 ## Screenshots
 
-[![Aircraft tab showing 11 live issues with numbered repair locations on the plane](screenshots/aircraft.png)](screenshots/aircraft.png)
+[![Aircraft tab showing 11 live issues with numbered repair locations on the plane](screenshots/aircraft.webp)](screenshots/aircraft.webp)
 
 | Events | Items |
 | --- | --- |
-| [![Filter failures by aircraft system and trigger events](screenshots/events.png)](screenshots/events.png) | [![Browse the item catalog by icon or search by name](screenshots/items.png)](screenshots/items.png) |
+| [![Filter failures by aircraft system and trigger events](screenshots/events.webp)](screenshots/events.webp) | [![Browse the item catalog by icon or search by name](screenshots/items.webp)](screenshots/items.webp) |
 | **Controls** | **Crew** |
-| [![Refuel, restore power, extinguish fires and clean the cabin](screenshots/controls.png)](screenshots/controls.png) | [![Manage shared funds, host powers and crew revival](screenshots/crew.png)](screenshots/crew.png) |
+| [![Refuel, restore power, extinguish fires and clean the cabin](screenshots/controls.webp)](screenshots/controls.webp) | [![Manage shared funds, host powers and crew revival](screenshots/crew.webp)](screenshots/crew.webp) |
 
 ## Controls
 
