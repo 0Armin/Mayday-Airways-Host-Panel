@@ -8,9 +8,11 @@ Built against the Mono version of Mayday Airways, build 27195830. Other versions
 
 > **Disclaimer**
 >
+> **Fair play only. Never use this mod in public lobbies, public matches or matchmaking.** In private sessions, agree on the rules with everyone before enabling any features. Never use the mod to gain an unfair advantage, harass other players, disrupt their games or submit assisted scores to leaderboards.
+>
 > Host Panel is an unofficial fan project, independent of the Mayday Airways developers and publisher. Use it at your own risk and follow the game and platform rules. No warranty or guarantee of account safety is provided.
 >
-> Use the panel only in private sessions with everyone's consent. Back up the shared save first. **Changes to funds, repairs and cabin cleanup can persist after uninstalling.** The game keeps running while the panel is open.
+> Back up the shared save first. **Changes to funds, repairs and cabin cleanup can persist after uninstalling.** The game keeps running while the panel is open.
 
 ## Install
 
