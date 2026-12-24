@@ -4,7 +4,13 @@ A host-only F6 menu for Mayday Airways on Windows x64. Pick failures on the airc
 
 **[Download the Windows release](https://github.com/0Armin/Mayday-Airways-Host-Panel/releases/latest)**
 
-Built against the Mono version of Mayday Airways, build 27195830. Other versions are unverified. Use a private session and a spare save. The game keeps running while the panel is open. Money, cleanup, and repairs can change the shared save.
+Built against the Mono version of Mayday Airways, build 27195830. Other versions are unverified.
+
+> **Disclaimer**
+>
+> Host Panel is an unofficial fan project, independent of the Mayday Airways developers and publisher. Use it at your own risk and follow the game and platform rules. No warranty or guarantee of account safety is provided.
+>
+> Use the panel only in private sessions with everyone's consent. Back up the shared save first. **Changes to funds, repairs and cabin cleanup can persist after uninstalling.** The game keeps running while the panel is open.
 
 ## Install
 
